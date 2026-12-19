@@ -97,7 +97,7 @@ def build_readme(payload: dict) -> str:
             "",
             "All links are stored in [`data/bookmarks.json`](data/bookmarks.json), which powers both the interactive GitHub Pages site and this `README.md`.",
             "",
-            "1. Add a new entry to the `bookmarks` array in `data/bookmarks.json` (or use the **+ Add Entry** helper button on the web page to generate the JSON snippet).",
+            "1. Add a new entry to the `bookmarks` array in `data/bookmarks.json`.",
             "2. Run the sync script to update `README.md` automatically:",
             "",
             "   ```bash",

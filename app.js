@@ -40,17 +40,6 @@ const els = {
   cardsGrid: document.getElementById("cards-grid"),
   emptyState: document.getElementById("empty-state"),
   emptyResetBtn: document.getElementById("empty-reset-btn"),
-  openAddModal: document.getElementById("open-add-modal"),
-  closeAddModal: document.getElementById("close-add-modal"),
-  entryModal: document.getElementById("entry-modal"),
-  entryForm: document.getElementById("entry-form"),
-  entryUrl: document.getElementById("entry-url"),
-  entryType: document.getElementById("entry-type"),
-  categorySuggestions: document.getElementById("category-suggestions"),
-  jsonOutputWrap: document.getElementById("json-output-wrap"),
-  jsonOutput: document.getElementById("json-output"),
-  copyJsonBtn: document.getElementById("copy-json-btn"),
-  downloadJsonBtn: document.getElementById("download-json-btn"),
 };
 
 function extractYouTubeId(rawUrl) {
@@ -90,15 +79,6 @@ function escapeHtml(str) {
     .replaceAll("'", "&#39;");
 }
 
-function slugify(text) {
-  return String(text || "bookmark")
-    .toLowerCase()
-    .trim()
-    .replace(/[^a-z0-9\s-]/g, "")
-    .replace(/\s+/g, "-")
-    .slice(0, 48) || "bookmark";
-}
-
 function getUniqueCategories() {
   return [...new Set(state.bookmarks.map((item) => item.category).filter(Boolean))];
 }
@@ -112,10 +92,6 @@ function updateStats() {
   els.statYoutube.textContent = String(yt);
   els.statWeb.textContent = String(total - yt);
   els.statCategories.textContent = String(categories);
-
-  els.categorySuggestions.innerHTML = getUniqueCategories()
-    .map((cat) => `<option value="${escapeHtml(cat)}"></option>`)
-    .join("");
 }
 
 function renderTypeTabs() {
@@ -396,94 +372,6 @@ function bindEvents() {
       els.searchInput.value = "";
       render();
     }
-  });
-
-  // Add Entry modal interactions
-  els.openAddModal.addEventListener("click", () => {
-    els.entryModal.showModal();
-    els.entryUrl.focus();
-  });
-
-  els.closeAddModal.addEventListener("click", () => {
-    els.entryModal.close();
-  });
-
-  els.entryModal.addEventListener("click", (e) => {
-    if (e.target === els.entryModal) els.entryModal.close();
-  });
-
-  els.entryUrl.addEventListener("input", () => {
-    if (extractYouTubeId(els.entryUrl.value)) {
-      els.entryType.value = "youtube";
-    }
-  });
-
-  els.entryForm.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const formData = new FormData(els.entryForm);
-    const title = String(formData.get("title") || "").trim();
-    const url = String(formData.get("url") || "").trim();
-    const type = String(formData.get("type") || "website");
-    const category = String(formData.get("category") || "General").trim();
-    const note = String(formData.get("note") || "").trim();
-    const pinned = Boolean(formData.get("pinned"));
-    const tags = String(formData.get("tags") || "")
-      .split(",")
-      .map((t) => t.trim().toLowerCase().replace(/^#/, ""))
-      .filter(Boolean);
-
-    const today = new Date().toISOString().slice(0, 10);
-    const entry = {
-      id: slugify(title),
-      title,
-      url,
-      type,
-      category,
-      tags,
-      note,
-      added: today,
-      pinned,
-    };
-
-    state.bookmarks.unshift(entry);
-    updateStats();
-    render();
-
-    els.jsonOutput.textContent = JSON.stringify(entry, null, 2);
-    els.jsonOutputWrap.hidden = false;
-    els.downloadJsonBtn.hidden = false;
-  });
-
-  els.copyJsonBtn.addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText(els.jsonOutput.textContent);
-      els.copyJsonBtn.textContent = "Copied!";
-      setTimeout(() => {
-        els.copyJsonBtn.textContent = "Copy JSON";
-      }, 1600);
-    } catch {
-      els.copyJsonBtn.textContent = "Select & Copy";
-    }
-  });
-
-  els.downloadJsonBtn.addEventListener("click", () => {
-    const updatedPayload = {
-      meta: state.payload?.meta || {
-        title: "Curated Links",
-        subtitle: els.subtitle.textContent.trim(),
-        owner: "LiwenXu-dot",
-      },
-      bookmarks: state.bookmarks,
-    };
-    const blob = new Blob([JSON.stringify(updatedPayload, null, 2) + "\n"], {
-      type: "application/json",
-    });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = "bookmarks.json";
-    link.click();
-    URL.revokeObjectURL(url);
   });
 }
 

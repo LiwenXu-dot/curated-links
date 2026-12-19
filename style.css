@@ -135,29 +135,7 @@ svg {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 14px;
-}
-
-.nav-link {
-  position: relative;
-  padding: 6px 4px;
-  font-weight: 700;
-  font-size: 15px;
-}
-
-.nav-link::after {
-  content: "";
-  position: absolute;
-  inset: auto -2px 1px;
-  height: 4px;
-  background: var(--ink);
-  border-radius: 999px;
-  transform: rotate(-2deg) scaleX(0);
-  transition: transform 0.16s ease;
-}
-
-.nav-link:hover::after {
-  transform: rotate(-2deg) scaleX(1);
+  gap: 12px;
 }
 
 .pill-btn {
@@ -734,166 +712,6 @@ main {
   margin: 0 8px;
 }
 
-/* Modal */
-.entry-modal {
-  padding: 0;
-  border: none;
-  background: transparent;
-  max-width: min(94vw, 620px);
-  width: 100%;
-}
-
-.entry-modal::backdrop {
-  background: rgba(16, 16, 16, 0.45);
-  backdrop-filter: blur(2px);
-}
-
-.modal-surface {
-  background: var(--surface);
-  border: var(--line-thick);
-  border-radius: var(--radius-lg);
-  box-shadow: 8px 8px 0 var(--ink);
-  padding: 24px;
-  max-height: 88vh;
-  overflow-y: auto;
-}
-
-.modal-header {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 18px;
-}
-
-.modal-header h2 {
-  font-size: 24px;
-  font-weight: 850;
-}
-
-.modal-subtitle {
-  font-size: 14px;
-  color: var(--ink-muted);
-  margin-top: 4px;
-}
-
-.icon-btn {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  border: var(--line);
-  background: var(--surface);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-}
-
-.icon-btn:hover {
-  background: var(--accent-red);
-}
-
-.form-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-}
-
-.field {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.field-full {
-  grid-column: 1 / -1;
-}
-
-.field span {
-  font-size: 13px;
-  font-weight: 800;
-}
-
-.field input,
-.field select,
-.field textarea {
-  padding: 10px 12px;
-  border: var(--line);
-  border-radius: 10px;
-  background: var(--surface-subtle);
-  font-size: 14px;
-}
-
-.field input:focus,
-.field select:focus,
-.field textarea:focus {
-  background: var(--surface);
-}
-
-.checkbox-field {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 14px;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.checkbox-field input {
-  width: 18px;
-  height: 18px;
-  accent-color: var(--ink);
-}
-
-.modal-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 18px;
-}
-
-.json-output-wrap {
-  margin-top: 20px;
-  padding-top: 16px;
-  border-top: 2px dashed rgba(16, 16, 16, 0.25);
-}
-
-.json-output-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 10px;
-  font-size: 13px;
-  font-weight: 800;
-}
-
-.json-output {
-  margin: 0;
-  padding: 14px;
-  border: var(--line);
-  border-radius: 12px;
-  background: #101010;
-  color: #f8fafc;
-  font-size: 12.5px;
-  line-height: 1.5;
-  overflow-x: auto;
-}
-
-.json-hint {
-  margin-top: 10px;
-  font-size: 13px;
-  color: var(--ink-muted);
-}
-
-code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.92em;
-  background: rgba(16, 16, 16, 0.06);
-  padding: 1px 5px;
-  border-radius: 5px;
-}
-
 @media (max-width: 860px) {
   .hero {
     grid-template-columns: 1fr;
@@ -920,10 +738,6 @@ code {
   }
 
   .cards-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .form-grid {
     grid-template-columns: 1fr;
   }
 }
