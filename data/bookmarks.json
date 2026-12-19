@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "title": "Curated Links",
+    "subtitle": "A personal English collection of favorite websites, YouTube videos, articles, and tools.",
+    "owner": "LiwenXu-dot",
+    "homepage": "https://liwenxu-dot.github.io/",
+    "repository": "https://github.com/LiwenXu-dot/curated-links"
+  },
+  "bookmarks": [
+    {
+      "id": "karpathy-build-gpt",
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "type": "youtube",
+      "category": "AI & Machine Learning",
+      "tags": ["youtube", "llm", "transformer", "pytorch"],
+      "note": "Andrej Karpathy walks through building a Generative Pretrained Transformer step by step in PyTorch.",
+      "added": "2026-12-19",
+      "pinned": true
+    },
+    {
+      "id": "3b1b-neural-network",
+      "title": "But what is a neural network? | Deep learning chapter 1",
+      "url": "https://www.youtube.com/watch?v=aircAruvnKk",
+      "type": "youtube",
+      "category": "AI & Machine Learning",
+      "tags": ["youtube", "deep-learning", "visual-math"],
+      "note": "3Blue1Brown's classic visual intuition for how multilayer neural networks represent and learn patterns.",
+      "added": "2026-12-19",
+      "pinned": true
+    },
+    {
+      "id": "mit-missing-semester",
+      "title": "The Missing Semester of Your CS Education",
+      "url": "https://missing.csail.mit.edu/",
+      "type": "website",
+      "category": "Engineering & CS",
+      "tags": ["shell", "git", "vim", "productivity"],
+      "note": "MIT course covering practical developer tools: shell scripting, Git internals, debugging, and profiling.",
+      "added": "2026-12-19",
+      "pinned": true
+    },
+    {
+      "id": "3b1b-linear-algebra",
+      "title": "Essence of linear algebra preview",
+      "url": "https://www.youtube.com/watch?v=kjBOesZCoqc",
+      "type": "youtube",
+      "category": "Engineering & CS",
+      "tags": ["youtube", "linear-algebra", "math"],
+      "note": "Geometric intuition behind vectors, matrices, transformations, and eigenvalues.",
+      "added": "2026-12-19",
+      "pinned": false
+    },
+    {
+      "id": "laws-of-ux",
+      "title": "Laws of UX",
+      "url": "https://lawsofux.com/",
+      "type": "website",
+      "category": "Design & Craft",
+      "tags": ["ux", "psychology", "interface-design"],
+      "note": "A concise, well-crafted reference of best practices and cognitive principles for building user interfaces.",
+      "added": "2026-12-19",
+      "pinned": true
+    },
+    {
+      "id": "excalidraw",
+      "title": "Excalidraw",
+      "url": "https://excalidraw.com/",
+      "type": "tool",
+      "category": "Design & Craft",
+      "tags": ["whiteboard", "diagrams", "hand-drawn"],
+      "note": "Virtual collaborative whiteboard for sketching architecture diagrams and notes with a hand-drawn look.",
+      "added": "2026-12-19",
+      "pinned": false
+    },
+    {
+      "id": "distill-pub",
+      "title": "Distill — Interactive Machine Learning Research",
+      "url": "https://distill.pub/",
+      "type": "article",
+      "category": "AI & Machine Learning",
+      "tags": ["research", "visualization", "ml"],
+      "note": "Interactive, deeply visual articles that make complex machine learning concepts clear and explorable.",
+      "added": "2026-12-19",
+      "pinned": false
+    },
+    {
+      "id": "mdn-web-docs",
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/",
+      "type": "website",
+      "category": "Engineering & CS",
+      "tags": ["html", "css", "javascript", "reference"],
+      "note": "Authoritative documentation and guides for modern web standards, CSS layout, and browser APIs.",
+      "added": "2026-12-19",
+      "pinned": false
+    },
+    {
+      "id": "paul-graham-essays",
+      "title": "Paul Graham — Essays",
+      "url": "https://paulgraham.com/articles.html",
+      "type": "article",
+      "category": "Reading & Essays",
+      "tags": ["essays", "startups", "writing", "thinking"],
+      "note": "Timeless essays on programming, independent thinking, writing clearly, and building great work.",
+      "added": "2026-12-19",
+      "pinned": false
+    },
+    {
+      "id": "worrydream",
+      "title": "Worrydream — Bret Victor",
+      "url": "https://worrydream.com/",
+      "type": "article",
+      "category": "Reading & Essays",
+      "tags": ["interactive-media", "tools-for-thought", "design"],
+      "note": "Explorations in explorable explanations, dynamic media, and humane tools for thinking.",
+      "added": "2026-12-19",
+      "pinned": false
+    },
+    {
+      "id": "devdocs",
+      "title": "DevDocs",
+      "url": "https://devdocs.io/",
+      "type": "tool",
+      "category": "Tools & Productivity",
+      "tags": ["docs", "search", "offline"],
+      "note": "Fast, unified, keyboard-friendly API documentation browser for dozens of languages and frameworks.",
+      "added": "2026-12-19",
+      "pinned": false
+    },
+    {
+      "id": "github-docs",
+      "title": "GitHub Docs",
+      "url": "https://docs.github.com/",
+      "type": "website",
+      "category": "Tools & Productivity",
+      "tags": ["git", "github-pages", "workflows"],
+      "note": "Official reference for Git workflows, GitHub Pages publishing, Actions, and SSH authentication.",
+      "added": "2026-12-19",
+      "pinned": false
+    }
+  ]
+}

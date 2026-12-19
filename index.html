@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curated Links · LiwenXu-dot</title>
+  <meta name="description" content="A personal English collection of favorite websites, YouTube videos, articles, and developer tools.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Reusable inline SVG icons -->
+  <svg class="symbols" aria-hidden="true">
+    <symbol id="icon-bookmark" viewBox="0 0 24 24">
+      <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1Z"/>
+    </symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.35 9.35 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/>
+    </symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24">
+      <path d="M14 5h5v5M19 5l-9 9M10 7H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-4"/>
+    </symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7"/>
+      <path d="m20 20-3.5-3.5"/>
+    </symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24">
+      <polygon points="8,5 19,12 8,19" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24">
+      <path fill="currentColor" d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/>
+    </symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24">
+      <path d="M12 5v14M5 12h14"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6 6 18"/>
+    </symbol>
+    <symbol id="icon-wave" viewBox="0 0 180 16">
+      <path d="M4 11Q54 1 174 6Q88 7 34 13" stroke-width="4"/>
+    </symbol>
+  </svg>
+
+  <div class="shell">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Curated Links Home">
+        <span class="brand-badge" aria-hidden="true">
+          <svg><use href="#icon-bookmark"/></svg>
+        </span>
+        <span class="brand-text">Curated Links</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="https://liwenxu-dot.github.io/" target="_blank" rel="noopener noreferrer">Home</a>
+        <a class="nav-link" href="./README.md" target="_blank" rel="noopener noreferrer">Markdown</a>
+        <button class="pill-btn accent-btn" id="open-add-modal" type="button">
+          <svg><use href="#icon-plus"/></svg>
+          <span>Add Entry</span>
+        </button>
+        <a class="pill-btn" href="https://github.com/LiwenXu-dot/curated-links" target="_blank" rel="noopener noreferrer" aria-label="View repository on GitHub">
+          <svg><use href="#icon-github"/></svg>
+          <span>GitHub</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">LiwenXu-dot · Web Bookmarks</p>
+          <h1>
+            Curated <span>Links<svg viewBox="0 0 180 16" aria-hidden="true"><use href="#icon-wave"/></svg></span>
+          </h1>
+          <p class="subtitle" id="site-subtitle">
+            A personal English collection of favorite websites, YouTube videos, articles, and tools worth revisiting.
+          </p>
+        </div>
+
+        <div class="stats-grid" aria-label="Collection overview">
+          <div class="stat-card">
+            <span class="stat-value" id="stat-total">—</span>
+            <span class="stat-label">Total Links</span>
+          </div>
+          <div class="stat-card stat-yt">
+            <span class="stat-value" id="stat-youtube">—</span>
+            <span class="stat-label">YouTube</span>
+          </div>
+          <div class="stat-card stat-web">
+            <span class="stat-value" id="stat-web">—</span>
+            <span class="stat-label">Web &amp; Tools</span>
+          </div>
+          <div class="stat-card stat-cat">
+            <span class="stat-value" id="stat-categories">—</span>
+            <span class="stat-label">Categories</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Search and filters">
+        <div class="search-row">
+          <label class="search-box" for="search-input">
+            <svg aria-hidden="true"><use href="#icon-search"/></svg>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Search titles, notes, tags, or domains… (press /)"
+              autocomplete="off"
+            >
+            <kbd class="kbd-hint" aria-hidden="true">/</kbd>
+          </label>
+
+          <div class="sort-wrap">
+            <label class="sr-only" for="sort-select">Sort bookmarks</label>
+            <select id="sort-select" class="sort-select">
+              <option value="featured">Pinned &amp; Newest</option>
+              <option value="newest">Newest First</option>
+              <option value="title">Title A–Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="type-tabs" id="type-tabs" role="tablist" aria-label="Filter by content type">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="category-row">
+          <div class="category-pills" id="category-pills" aria-label="Filter by category">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <div class="active-filters" id="active-filters" hidden>
+          <span class="result-count" id="result-count"></span>
+          <div class="active-chips" id="active-chips"></div>
+          <button class="text-reset" id="reset-filters" type="button">Reset all</button>
+        </div>
+      </section>
+
+      <section class="gallery-section" aria-live="polite">
+        <div class="cards-grid" id="cards-grid">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-title">No matching bookmarks found</p>
+          <p class="empty-copy">Try adjusting your search keywords, content type, or category filters.</p>
+          <button class="pill-btn primary-btn" id="empty-reset-btn" type="button">Show all links</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Curated by <a href="https://github.com/LiwenXu-dot" target="_blank" rel="noopener noreferrer">LiwenXu-dot</a>
+        <span class="sep" aria-hidden="true">·</span>
+        Powered by <a href="./data/bookmarks.json" target="_blank" rel="noopener noreferrer">bookmarks.json</a> &amp; GitHub Pages
+      </p>
+    </footer>
+  </div>
+
+  <!-- Add Entry Helper Modal -->
+  <dialog class="entry-modal" id="entry-modal" aria-labelledby="modal-title">
+    <div class="modal-surface">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-title">New Bookmark Entry</h2>
+          <p class="modal-subtitle">Generate a ready-to-commit JSON entry for <code>data/bookmarks.json</code>.</p>
+        </div>
+        <button class="icon-btn" id="close-add-modal" type="button" aria-label="Close modal">
+          <svg><use href="#icon-close"/></svg>
+        </button>
+      </div>
+
+      <form class="entry-form" id="entry-form">
+        <div class="form-grid">
+          <label class="field field-full">
+            <span>URL *</span>
+            <input type="url" name="url" id="entry-url" required placeholder="https://www.youtube.com/watch?v=... or https://example.com">
+          </label>
+
+          <label class="field field-full">
+            <span>Title *</span>
+            <input type="text" name="title" id="entry-title" required placeholder="Concise English title">
+          </label>
+
+          <label class="field">
+            <span>Type</span>
+            <select name="type" id="entry-type">
+              <option value="website">Website</option>
+              <option value="youtube">YouTube</option>
+              <option value="article">Article</option>
+              <option value="tool">Tool</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Category *</span>
+            <input type="text" name="category" id="entry-category" list="category-suggestions" required placeholder="e.g. AI &amp; Machine Learning">
+            <datalist id="category-suggestions"></datalist>
+          </label>
+
+          <label class="field field-full">
+            <span>Tags (comma-separated)</span>
+            <input type="text" name="tags" id="entry-tags" placeholder="youtube, deep-learning, design">
+          </label>
+
+          <label class="field field-full">
+            <span>Note</span>
+            <textarea name="note" id="entry-note" rows="3" placeholder="Why is this link worth saving?"></textarea>
+          </label>
+
+          <label class="checkbox-field field-full">
+            <input type="checkbox" name="pinned" id="entry-pinned">
+            <span>Pin to top of the list</span>
+          </label>
+        </div>
+
+        <div class="modal-actions">
+          <button class="pill-btn primary-btn" type="submit">Preview &amp; Generate JSON</button>
+          <button class="pill-btn" type="button" id="download-json-btn" hidden>Download bookmarks.json</button>
+        </div>
+      </form>
+
+      <div class="json-output-wrap" id="json-output-wrap" hidden>
+        <div class="json-output-head">
+          <span>Snippet for <code>data/bookmarks.json</code></span>
+          <button class="pill-btn small-btn" type="button" id="copy-json-btn">Copy JSON</button>
+        </div>
+        <pre class="json-output" id="json-output"></pre>
+        <p class="json-hint">Added temporarily to this page preview. Paste into <code>data/bookmarks.json</code> (or replace with the downloaded file) and run <code>python3 scripts/sync_readme.py</code> before pushing.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
