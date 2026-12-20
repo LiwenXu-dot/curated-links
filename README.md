@@ -1,68 +1,80 @@
 # Curated Links
 
-> A personal English collection of favorite websites, YouTube videos, articles, and tools.
+> A personal English collection of favorite websites, YouTube videos, animated shorts, and tools.
 
 **Live Bookmark Viewer:** [https://liwenxu-dot.github.io/curated-links/](https://liwenxu-dot.github.io/curated-links/)  
-**Total Bookmarks:** `12` (3 YouTube videos, 9 web pages & tools across 5 categories)
+**Total Bookmarks:** `20` (20 YouTube videos, 0 web pages & tools across 2 categories)
 
 ## Categories
 
-- [AI & Machine Learning](#ai--machine-learning) (3)
-- [Engineering & CS](#engineering--cs) (3)
-- [Design & Craft](#design--craft) (2)
-- [Reading & Essays](#reading--essays) (2)
-- [Tools & Productivity](#tools--productivity) (2)
+- [Steve Cutts](#steve-cutts) (17)
+- [Indie Animated Shorts](#indie-animated-shorts) (3)
 
-## AI & Machine Learning
+## Steve Cutts
 
-- **[But what is a neural network? | Deep learning chapter 1](https://www.youtube.com/watch?v=aircAruvnKk)** `YouTube` ★
-  3Blue1Brown's classic visual intuition for how multilayer neural networks represent and learn patterns.
-  Tags: `#youtube` `#deep-learning` `#visual-math`
-- **[Let's build GPT: from scratch, in code, spelled out.](https://www.youtube.com/watch?v=kCc8FmEb1nY)** `YouTube` ★
-  Andrej Karpathy walks through building a Generative Pretrained Transformer step by step in PyTorch.
-  Tags: `#youtube` `#llm` `#transformer` `#pytorch`
-- **[Distill — Interactive Machine Learning Research](https://distill.pub/)** `Article`
-  Interactive, deeply visual articles that make complex machine learning concepts clear and explorable.
-  Tags: `#research` `#visualization` `#ml`
+- **[Happiness](https://www.youtube.com/watch?v=e9dZQelULDk)** `YouTube` ★
+  Steve Cutts' satirical animated short following a rat's relentless chase for happiness through consumerism, screens, and quick fixes. (4:17)
+  Tags: `#steve-cutts` `#animation` `#satire` `#short-film`
+- **[MAN](https://www.youtube.com/watch?v=WfGMYdalClU)** `YouTube` ★
+  Steve Cutts' iconic satirical animation examining humanity's relationship with the natural world. (3:37)
+  Tags: `#steve-cutts` `#animation` `#satire` `#environment`
+- **[The Invisible Prison](https://www.youtube.com/watch?v=8v0lqe8j58Y)** `YouTube` ★
+  Animated short film by Steve Cutts. (8:20)
+  Tags: `#steve-cutts` `#animation` `#short-film`
+- **[A Brief Disagreement](https://www.youtube.com/watch?v=9x7FGbW3IVc)** `YouTube`
+  Animated short by Steve Cutts tracing escalating human conflict across history. (3:06)
+  Tags: `#steve-cutts` `#animation` `#satire` `#short-film`
+- **[A perfect day at the office](https://www.youtube.com/shorts/P66dXblfrsU)** `YouTube`
+  Animated YouTube Short by Steve Cutts on office life and automation.
+  Tags: `#steve-cutts` `#animation` `#shorts` `#automation`
+- **[Anytime is ice cream time](https://www.youtube.com/watch?v=VXeQDCNEyCM)** `YouTube`
+  Offbeat animated short by Steve Cutts. (4:07)
+  Tags: `#steve-cutts` `#animation` `#short-film`
+- **[Argument #409 Trailer](https://www.youtube.com/watch?v=Z7OWIQUwp5M)** `YouTube`
+  Short animated trailer by Steve Cutts. (0:56)
+  Tags: `#steve-cutts` `#animation` `#trailer`
+- **[Duck Hunt (E4 Esting)](https://www.youtube.com/watch?v=gcwicT0Uk7I)** `YouTube`
+  Brief E4 Esting animated bumper by Steve Cutts. (0:10)
+  Tags: `#steve-cutts` `#animation` `#short-clip`
+- **[Fear Of The Deer](https://www.youtube.com/watch?v=J6FPBV_ql6I)** `YouTube`
+  Darkly humorous animated short by Steve Cutts. (1:47)
+  Tags: `#steve-cutts` `#animation` `#short-film`
+- **[In The Fall](https://www.youtube.com/watch?v=A-rEb0KuopI)** `YouTube`
+  Early animated short by Steve Cutts exploring a life flashing by during a fall. (1:44)
+  Tags: `#steve-cutts` `#animation` `#short-film`
+- **[Infinity Loop](https://www.youtube.com/shorts/Oa8O8rSG2lQ)** `YouTube`
+  Looping animated YouTube Short by Steve Cutts reflecting on generations and aging.
+  Tags: `#steve-cutts` `#animation` `#shorts` `#loop`
+- **[Loop#3](https://www.youtube.com/shorts/kH2zxURfotA)** `YouTube`
+  Looping animated YouTube Short by Steve Cutts.
+  Tags: `#steve-cutts` `#animation` `#shorts` `#loop`
+- **[MAN 2020](https://www.youtube.com/watch?v=DaFRheiGED0)** `YouTube`
+  Follow-up animated short to MAN reflecting on humanity and nature during 2020. (1:06)
+  Tags: `#steve-cutts` `#animation` `#satire` `#environment`
+- **[The Turning Point](https://www.youtube.com/watch?v=p7LDk4D3Q3U)** `YouTube`
+  Animated short by Steve Cutts flipping the roles of humans and wildlife to confront environmental destruction. (3:28)
+  Tags: `#steve-cutts` `#animation` `#satire` `#environment`
+- **[The Walk Home](https://www.youtube.com/watch?v=td2wFcD424Y)** `YouTube`
+  Surreal, darkly comic animated short by Steve Cutts. (5:08)
+  Tags: `#steve-cutts` `#animation` `#short-film`
+- **[What a hunt!](https://www.youtube.com/watch?v=S-lfXCrJqB4)** `YouTube`
+  Animated short by Steve Cutts with a sharp twist on trophy hunting. (1:35)
+  Tags: `#steve-cutts` `#animation` `#satire`
+- **[Where Are They Now?](https://www.youtube.com/watch?v=BsjwrA_Oo18)** `YouTube`
+  Satirical animated short by Steve Cutts imagining the lives of forgotten cartoon characters. (5:49)
+  Tags: `#steve-cutts` `#animation` `#satire` `#short-film`
 
-## Engineering & CS
+## Indie Animated Shorts
 
-- **[The Missing Semester of Your CS Education](https://missing.csail.mit.edu/)** `Website` ★
-  MIT course covering practical developer tools: shell scripting, Git internals, debugging, and profiling.
-  Tags: `#shell` `#git` `#vim` `#productivity`
-- **[Essence of linear algebra preview](https://www.youtube.com/watch?v=kjBOesZCoqc)** `YouTube`
-  Geometric intuition behind vectors, matrices, transformations, and eigenvalues.
-  Tags: `#youtube` `#linear-algebra` `#math`
-- **[MDN Web Docs](https://developer.mozilla.org/)** `Website`
-  Authoritative documentation and guides for modern web standards, CSS layout, and browser APIs.
-  Tags: `#html` `#css` `#javascript` `#reference`
-
-## Design & Craft
-
-- **[Laws of UX](https://lawsofux.com/)** `Website` ★
-  A concise, well-crafted reference of best practices and cognitive principles for building user interfaces.
-  Tags: `#ux` `#psychology` `#interface-design`
-- **[Excalidraw](https://excalidraw.com/)** `Tool`
-  Virtual collaborative whiteboard for sketching architecture diagrams and notes with a hand-drawn look.
-  Tags: `#whiteboard` `#diagrams` `#hand-drawn`
-
-## Reading & Essays
-
-- **[Paul Graham — Essays](https://paulgraham.com/articles.html)** `Article`
-  Timeless essays on programming, independent thinking, writing clearly, and building great work.
-  Tags: `#essays` `#startups` `#writing` `#thinking`
-- **[Worrydream — Bret Victor](https://worrydream.com/)** `Article`
-  Explorations in explorable explanations, dynamic media, and humane tools for thinking.
-  Tags: `#interactive-media` `#tools-for-thought` `#design`
-
-## Tools & Productivity
-
-- **[DevDocs](https://devdocs.io/)** `Tool`
-  Fast, unified, keyboard-friendly API documentation browser for dozens of languages and frameworks.
-  Tags: `#docs` `#search` `#offline`
-- **[GitHub Docs](https://docs.github.com/)** `Website`
-  Official reference for Git workflows, GitHub Pages publishing, Actions, and SSH authentication.
-  Tags: `#git` `#github-pages` `#workflows`
+- **[Cosmohedron | Animated Short](https://www.youtube.com/watch?v=3pxrECZYEAA)** `YouTube` ★
+  Animated short film by Duncan Hatch.
+  Tags: `#duncan-hatch` `#animation` `#short-film`
+- **[TRANSMUTATION](https://www.youtube.com/watch?v=mUWvzXt5Qi4)** `YouTube` ★
+  Animated short film by Duncan Hatch.
+  Tags: `#duncan-hatch` `#animation` `#short-film`
+- **[Vegeversary](https://www.youtube.com/watch?v=v6hDSrv6_GE)** `YouTube` ★
+  Animated short film by Sarah Mae Schmidt.
+  Tags: `#sarah-mae-schmidt` `#animation` `#short-film`
 
 ---
 
